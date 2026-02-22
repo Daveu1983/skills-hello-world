@@ -5,7 +5,6 @@ A small repository for experimenting with agent skills — reusable instruction 
 ## Contents
 
 - **skills/hello-world/** — an agent skill that prompts for a programming language and generates a correct, runnable Hello World program for it
-- **hello.c / hello.js** — example outputs generated while testing the skill
 
 ## Agent skills
 
