@@ -15,7 +15,7 @@ Skills follow the [Agent Skills](https://agentskills.io) open standard. Each ski
 
 ## Adding a new skill
 
-1. Create a directory under `.claude/skills/` named after your skill (lowercase, hyphens only).
+1. Create a directory under `skills/` named after your skill (lowercase, hyphens only).
 2. Add a `SKILL.md` file with valid frontmatter (`name`, `description`) and clear instructions.
 3. Keep instructions agent-agnostic — avoid referencing tools specific to a single agent product.
 4. Optionally add `scripts/`, `references/`, or `assets/` subdirectories for supporting files.
