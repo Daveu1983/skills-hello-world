@@ -5,7 +5,7 @@ This repository is a collection of Agent Skills — reusable instructions that A
 ## Repository structure
 
 ```
-.claude/skills/<skill-name>/SKILL.md   # Skills (Agent Skills format)
+skills/<skill-name>/SKILL.md   # Skills (Agent Skills format)
 AGENTS.md                              # This file
 ```
 
